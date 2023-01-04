@@ -14,3 +14,6 @@
 3. Eg. Functional Programming
 4. SQL, Prolog
 
+Why do we work with immutables in Functional Programming? What is its significance?
+https://www.learningjournal.guru/article/scala/functional-programming/immutability-in-functional-programming/
+https://www.quora.com/Why-is-immutability-important-in-functional-programming
