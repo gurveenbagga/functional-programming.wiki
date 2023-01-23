@@ -5,3 +5,7 @@ There are no solely functions present in a programming language called Java. Fun
 3. From Java 8 onwards, [lambda expressions](https://www.geeksforgeeks.org/lambda-expressions-java-8/) can be used to represent the instance of a functional interface. 
 4. A functional interface can have any number of default methods. 
 5. Eg. Runnable, ActionListener, Comparable
+
+
+References:
+1. https://www.digitalocean.com/community/tutorials/java-8-functional-interfaces
