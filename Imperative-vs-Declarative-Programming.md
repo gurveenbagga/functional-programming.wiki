@@ -26,6 +26,13 @@ https://github.com/gurveenbagga/functional-programming/blob/master/src/main/java
 6. The functional-style version is more intuitive.
 
 
+### NOTE:
+We write iterations all the time to process a list of objects and to work with sets and maps. The iterators we’re used to in Java are familiar and primitive, but not simple. Not only do they take a few lines of code to work with; they’re also quite hard to compose.
+How do we iterate and print each element in a collection? We could use a for loop. How do we select some elements from a collection? With the same for loop, but some extra mutable variables have to step in to support the opera- tion. Now after selecting the values, how do we reduce the results to a single value, such as a minimum, a maximum, or an average? More looping, more mutable variables.
+Why Code in the Functional Style?
+  
+That’s like having a jack-of-all-iterations, but a master of none. Java now provides specialized internal iterators for various operations: one to simply loop, one to map data values, one to filter out select values, one to reduce, and several convenience functions to pick the min, the max, the average, and so on. In addition, these operations nicely compose so we can combine a variety of them to implement the business logic with greater ease and less code.
+
 
 
 
