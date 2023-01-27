@@ -22,8 +22,7 @@ https://github.com/gurveenbagga/functional-programming/blob/master/src/main/java
 2. The functional version can easily be parallelized. If the computation was time consuming, we can easily run it concurrently for each element in the list. If we parallelized the imperative version, we’d have to worry about concurrent modification of the totalOfDiscountedPrices variable. In the func- tional version we gain access to the variable only after it’s fully baked, which removes the thread-safety concerns.
 3. The code is more expressive. Rather than conveying the intent in multiple steps—create an initial dummy value, loop through prices, add discounted values to the variable, and so on—we simply ask the list’s map() method to return another list with discounted values, and sum it.
 4. The functional-style version is more concise.
-5. The functional-style version is more expressive.
-6. The functional-style version is more intuitive.
+5. The functional-style version is more intuitive.
 
 
 ### NOTE:
